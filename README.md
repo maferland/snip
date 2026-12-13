@@ -25,13 +25,15 @@ No action needed. Just copy links like normal.
 
 ## Install
 
+The prebuilt app requires Apple Silicon and macOS 14 (Sonoma) or later. It uses about 5 MB of disk space.
+
 **Homebrew** (recommended):
 ```bash
 brew tap maferland/tap
 brew install --cask snip
 ```
 
-**Manual**: Download DMG from [Releases](https://github.com/maferland/snip/releases), open it, drag `Snip.app` to Applications.
+**Manual**: Download the DMG from the [latest release](https://github.com/maferland/snip/releases/latest), open it, and drag `Snip.app` to Applications. Then open Snip from Applications.
 
 **Build from source**:
 ```bash
@@ -72,11 +74,6 @@ Run `Snip`. A link icon appears in your menu bar. That's it.
 ## Privacy
 
 Snip runs entirely on your Mac. No network requests. No data collection. No analytics (ironic, right?).
-
-## Requirements
-
-- macOS 14 (Sonoma) or later
-- ~5MB disk space
 
 ## Support
 
