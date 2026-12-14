@@ -28,9 +28,13 @@ No action needed. Just copy links like normal.
 The prebuilt app requires Apple Silicon and macOS 14 (Sonoma) or later. It uses about 5 MB of disk space.
 
 **Homebrew** (recommended):
+
+The `brew trust` step is required on Homebrew 6.0 and later. If you use an earlier Homebrew version, run only the tap and install commands.
+
 ```bash
 brew tap maferland/tap
-brew install --cask snip
+brew trust --cask maferland/tap/snip
+brew install --cask maferland/tap/snip
 ```
 
 **Manual**: Download the DMG from the [latest release](https://github.com/maferland/snip/releases/latest), open it, and drag `Snip.app` to Applications. Then open Snip from Applications.
